@@ -21,6 +21,7 @@ Group=redis
 ExecStart=/usr/local/bin/redis-server /etc/redis/redis.conf
 ExecStop=/usr/local/bin/redis-cli shutdown
 Restart=always
+Type=forking
 
 [Install]
 WantedBy=multi-user.target
