@@ -1,4 +1,4 @@
-* Redis >= 5.0.0
+## 1. Redis >= 5.0.0
 [Redis Download](https://redis.io/download)
 ```
 tar xzf redis-5.tar.gz
@@ -7,7 +7,7 @@ make
 sudo cp redis-server redis-cli /usr/local/bin
 ```
 
-* Create Startup Service for Redis
+## 2. Create Startup Service for Redis
 
 sudo nano /etc/systemd/system/redis.service
 ```
@@ -27,7 +27,7 @@ Type=forking
 WantedBy=multi-user.target
 ```
 
-* Additional Redis Setup
+## 3. Additional Setup
 ```
 sudo adduser --system --group --no-create-home redis
 sudo mkdir /var/lib/redis
